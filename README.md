@@ -1,4 +1,4 @@
-# starter_project
+# Zeynep and Harry's LSCN project
 
 A starting point for a new analysis project. Click **Use this template**
 (it can be private), rename it, and build
