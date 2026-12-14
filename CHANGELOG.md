@@ -5,6 +5,14 @@ with Zenodo connected, gets a DOI); see "Releasing" in the README.
 
 ## [Unreleased]
 
+### Added
+- `starter_project.merfish` and `scripts/compare_merfish.py`: compare the
+  ABC atlas septum MERFISH with Reid et al. (GSE282127) in their 146 shared
+  genes. Carries ABC subclasses and LSX supertypes to Reid cells, matches
+  Reid Leiden clusters to ABC subclasses, finds Reid's tissue sections and
+  places each along the A-P axis against ABC, and maps Crhr2 (Reid only)
+  onto ABC supertypes. scikit-learn and scipy are now direct dependencies.
+
 ### Changed
 - starter_project is a GitHub template: start a project with **Use this
   template** (which allows private repositories) instead of forking.

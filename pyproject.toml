@@ -9,6 +9,8 @@ dependencies = [
     "raphael",
     "matplotlib>=3.8",
     "ipykernel>=6.29",          # runs the notebooks in VS Code
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
 ]
 
 [project.optional-dependencies]
